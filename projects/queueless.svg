@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Arial,sans-serif">
+  <title>Queueless digital ticket and live counter notification illustration</title>
+  <path fill="#123b50" d="M0 0h800v400H0z"/>
+  <g stroke="#23556a" stroke-width="2" fill="none"><circle cx="620" cy="206" r="184"/><circle cx="620" cy="206" r="226"/><circle cx="620" cy="206" r="268"/></g>
+  <g transform="translate(54 98)" fill="#86e2d0"><circle cx="27" cy="27" r="22" fill="none" stroke="#86e2d0" stroke-width="10"/><path d="M34 31l27 27H46L19 31z"/><text y="130" fill="#fff" font-size="61" font-weight="bold" letter-spacing="-2">Queueless</text><text y="177" font-size="26">Live queue updates</text></g>
+  <g transform="translate(479 42) rotate(5 130 158)"><path d="M20 0h220q20 0 20 20v167a16 16 0 0 0 0 32v77q0 20-20 20H20q-20 0-20-20v-77a16 16 0 0 0 0-32V20Q0 0 20 0" fill="#fffbef"/><path stroke="#94a8a8" stroke-width="3" stroke-dasharray="7 7" d="M25 203h210"/><g text-anchor="middle" fill="#123b50"><text x="130" y="56" font-size="18" letter-spacing="4">YOUR TICKET</text><text x="130" y="154" font-weight="bold" font-size="88">A12</text><rect x="25" y="234" width="210" height="53" rx="26" fill="#86e2d0"/><text x="130" y="269" font-size="25" font-weight="bold">Counter 3</text></g></g>
+</svg>

@@ -1,0 +1,1 @@
+import{i as e,t}from"./react-sySUN5R7.js";import{s as n}from"./three-BalFdHDh.js";var r=e(t(),1);function i({onProgress:e}){let{progress:t}=n();return(0,r.useEffect)(()=>{e(t)},[t,e]),null}export{i as default};

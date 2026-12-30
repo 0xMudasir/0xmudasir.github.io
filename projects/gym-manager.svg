@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Arial,sans-serif">
+  <title>Gym Manager payment and renewal workflow</title>
+  <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.5" fill="#435154"/></pattern></defs>
+  <path fill="#172428" d="M0 0h800v400H0z"/><path fill="url(#dots)" d="M0 0h800v400H0z"/>
+  <g fill="#e2fa90" font-weight="bold"><text x="50" y="65" font-size="22" letter-spacing="3">GYM MANAGER</text><text x="750" y="65" text-anchor="end" font-size="22">n8n</text></g>
+  <path d="M205 222H355M451 222H600" stroke="#cef77c" stroke-dasharray="7 7" stroke-width="4"/>
+  <g fill="#cef77c"><path d="M294 212l16 10-16 10zM544 212l16 10-16 10z"/></g>
+  <g fill="#25383b" stroke="#648084" stroke-width="2"><rect x="96" y="163" width="112" height="112" rx="28"/><rect x="592" y="163" width="112" height="112" rx="28"/></g>
+  <rect x="344" y="163" width="112" height="112" rx="28" fill="#cef77c"/>
+  <g fill="none" stroke="#cef77c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="122" y="198" width="60" height="42" rx="6"/><path d="M122 211h60m-49 17h10M624 191h48v56h-48zM624 207h48m-48 19h48m-30-19v40"/><path d="M424 208a26 26 0 1 0 0 24m-1-41v18h-18m-16 10 8 8 15-16" stroke="#192a27"/></g>
+  <g font-size="25" text-anchor="middle" fill="#f4f9ee"><text x="152" y="325">Payment</text><text x="400" y="325">Renewal</text><text x="648" y="325">Google Sheets</text></g>
+</svg>

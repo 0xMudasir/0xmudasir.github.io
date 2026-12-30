@@ -1,126 +1,42 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mudasir Ali · Software Engineer</title>
-  <meta name="description" content="Mudasir Ali, Software Engineering student at Air University, Islamabad. Full-stack web apps, ML-backed services and Flutter mobile apps, shipped with CI/CD, Docker and AWS.">
-  <meta property="og:title" content="Mudasir Ali · Software Engineer">
-  <meta property="og:description" content="Full-stack web apps, ML-backed services and Flutter mobile apps, shipped with CI/CD, Docker and AWS.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://0xmudasir.github.io/">
-  <meta property="og:image" content="https://0xmudasir.github.io/images/smell-risk.png">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a class="skip" href="#projects">Skip to projects</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mudasir Ali — AI Automation & Software Engineer</title>
+    <meta
+      name="description"
+      content="Explore Mudasir Ali’s AI receptionists, n8n workflows, web and mobile apps. See how Vynexa handles bookings and Queueless manages digital waiting lines."
+    />
+    <meta name="author" content="Mudasir Ali" />
+    <meta name="theme-color" content="#13121A" />
 
-  <header class="site-header">
-    <nav class="container nav" aria-label="Main">
-      <a class="brand" href="#top">Mudasir Ali</a>
-      <ul>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-  <main id="top">
-    <section class="hero container">
-      <p class="eyebrow">Software Engineering student · Air University, Islamabad</p>
-      <h1>Mudasir Ali</h1>
-      <p class="lead">I build full-stack web apps, ML-backed services and Flutter mobile apps, and ship them with CI/CD, Docker and AWS.</p>
-      <p class="status">Open to internships and junior software engineering roles.</p>
-      <div class="actions">
-        <a class="button primary" href="#projects">View projects</a>
-        <a class="button" href="https://github.com/0xMudasir">GitHub</a>
-        <a class="button" href="https://www.linkedin.com/in/mudasir-shamshad-5159282b9">LinkedIn</a>
-      </div>
-    </section>
-
-    <section id="projects" class="container section">
-      <h2>Projects</h2>
-      <div class="projects">
-
-        <article class="project">
-          <img src="images/smell-risk.png" alt="Smell Risk Dashboard overview page with dataset size, best model and paper comparison" width="1280" height="640" loading="lazy">
-          <div class="project-body">
-            <h3>Smell Risk Dashboard</h3>
-            <p>Replicates a published ML study on 107,554 Java code entities and ships an explainable quality gate: every prediction gets a risk tier, the metric thresholds it crosses and its top contributing metrics.</p>
-            <ul class="tags"><li>Python</li><li>XGBoost</li><li>Angular</li><li>PHP</li><li>Flask</li><li>Docker</li><li>GitHub Actions</li><li>AWS EC2</li></ul>
-            <p class="links"><a href="https://0xmudasir.github.io/smell-risk-cicd/">Live demo</a><a href="https://github.com/0xMudasir/smell-risk-cicd">Code</a></p>
-          </div>
-        </article>
-
-        <article class="project">
-          <img src="images/vynexa.png" alt="Vynexa Live Call screen with sample calls, outcome panel and the four agents" width="1280" height="640" loading="lazy">
-          <div class="project-body">
-            <h3>Vynexa</h3>
-            <p>AI receptionist for home-service businesses. A multi-agent pipeline books jobs into a real calendar, answers from the company's knowledge base and escalates emergencies; a reply guard checks every answer before it is spoken.</p>
-            <ul class="tags"><li>Python</li><li>FastAPI</li><li>LLM agents</li><li>RAG</li><li>SQLite</li><li>Docker</li></ul>
-            <p class="links"><a href="https://github.com/0xMudasir/Vynexa">Code</a></p>
-          </div>
-        </article>
-
-        <article class="project">
-          <img src="images/safety-system.png" alt="Personal Safety System title card" width="1280" height="640" loading="lazy">
-          <div class="project-body">
-            <h3>Personal Safety System</h3>
-            <p>Final-year project. An offline-first mobile app with three ways to trigger SOS, safety checks that escalate automatically, push alerts with an SMS fallback, and journey monitoring that detects route deviation and delays without internet.</p>
-            <ul class="tags"><li>Flutter</li><li>Dart</li><li>TypeScript</li><li>Express</li><li>PostgreSQL</li><li>Firebase</li><li>Mapbox</li></ul>
-            <p class="links"><a href="https://github.com/0xMudasir/safety-system">Code</a></p>
-          </div>
-        </article>
-
-        <article class="project">
-          <img src="images/healthlink.png" alt="HealthLink admin overview with doctor, patient and appointment counts" width="1280" height="640" loading="lazy">
-          <div class="project-body">
-            <h3>HealthLink</h3>
-            <p>Role-based healthcare platform: patients book appointments, admins assign doctors, and doctors run each treatment with checkups, prescriptions, follow-ups and email notifications.</p>
-            <ul class="tags"><li>Next.js</li><li>React</li><li>Express</li><li>MongoDB</li><li>JWT</li></ul>
-            <p class="links"><a href="https://github.com/0xMudasir/healthlink">Code</a></p>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="skills" class="container section">
-      <h2>Skills</h2>
-      <div class="skills">
-        <div>
-          <h3>Languages</h3>
-          <ul class="tags"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Dart</li><li>Java</li><li>PHP</li></ul>
-        </div>
-        <div>
-          <h3>Frameworks</h3>
-          <ul class="tags"><li>Next.js</li><li>React</li><li>Angular</li><li>Node.js / Express</li><li>FastAPI</li><li>Flask</li><li>Flutter</li></ul>
-        </div>
-        <div>
-          <h3>Data &amp; ML</h3>
-          <ul class="tags"><li>scikit-learn</li><li>XGBoost</li><li>pandas</li><li>PostgreSQL</li><li>MongoDB</li><li>SQLite</li></ul>
-        </div>
-        <div>
-          <h3>DevOps &amp; testing</h3>
-          <ul class="tags"><li>Docker</li><li>GitHub Actions</li><li>AWS EC2</li><li>Ansible</li><li>pytest</li><li>Playwright</li></ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="container section contact">
-      <h2>Contact</h2>
-      <p>The best way to reach me is on LinkedIn. My code is on GitHub.</p>
-      <div class="actions">
-        <a class="button primary" href="https://www.linkedin.com/in/mudasir-shamshad-5159282b9">LinkedIn</a>
-        <a class="button" href="https://github.com/0xMudasir">GitHub</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="container footer">
-    <p>© 2026 Mudasir Ali · Islamabad, Pakistan</p>
-  </footer>
-</body>
+    <link rel="canonical" href="https://0xmudasir.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mudasir Ali" />
+    <meta property="og:title" content="Mudasir Ali — AI Automation & Software Engineer" />
+    <meta
+      property="og:description"
+      content="AI receptionists, n8n workflows and custom software for service businesses. Explore Vynexa, Gym Manager and Queueless."
+    />
+    <meta property="og:url" content="https://0xmudasir.github.io/" />
+    <meta property="og:image" content="https://0xmudasir.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Mudasir Ali — Software Engineer & Founder" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-Ccq2jd3J.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/react-sySUN5R7.js">
+    <link rel="modulepreload" crossorigin href="/assets/profile-E9DERYlP.js">
+    <link rel="stylesheet" crossorigin href="/assets/profile-D1RqNctS.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-Ck3d4DdQ.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>
